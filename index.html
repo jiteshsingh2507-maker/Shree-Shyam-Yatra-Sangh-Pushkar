@@ -229,6 +229,7 @@ button:hover{
     flex-shrink:0;
     object-fit:cover;
     height:500px;
+    
 }
 
      .prev,.next{
@@ -953,6 +954,23 @@ font-size:15px;
         /* Mobile */
         @media (max-width: 768px) {
 
+    .slider{
+        width:95%;
+    }
+
+    .slides img{
+        height:auto;     
+        max-height: 250px;
+        object-fit:cover;
+    }
+
+    .prev,
+    .next{
+        padding:10px;
+        font-size:18px;
+    }
+
+
 .contact-details{
     grid-template-columns:1fr;
 }
@@ -1136,11 +1154,23 @@ font-size:15px;
             .footer {
                 margin: 0;
                 padding: 2rem 1.5rem;
+            }.footer-content {
+                grid-template-columns: 1fr;
+                gap:25px;
             }
+             .footer-logo{
+    text-align:center;
+}
 
-            .footer-content {
-                grid-template-columns: 1fr 1fr;
-            }
+.footer-top{
+    flex-direction:column;
+    gap:20px;
+}
+
+.social-links{
+    justify-content:center;
+}
+
 
             .footer-bottom {
                 flex-direction: column;
@@ -1281,7 +1311,8 @@ font-size:15px;
 
 /* Book Now & Coming Soon */
 .book-btn,
-.coming-soon{
+.coming-soon
+{
     display:flex;
     justify-content:center;
     align-items:center;
@@ -1317,7 +1348,31 @@ font-size:15px;
 .coming-soon:hover{
     transform:none;
 }
+.booking-closed{ display:flex;
+    justify-content:center;
+    align-items:center;
 
+    width:170px;
+    height:50px;
+
+    background:rgb(177, 32, 32);
+    color:#fff;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-size:17px;
+    font-weight:600;
+
+    white-space:nowrap;
+
+    transition:.3s;
+}
+.booking-closed:hover{
+    transform:translateY(-2px);
+    background: rgb(208, 30, 30);
+}
 html{
     scroll-behavior: smooth;
 }
@@ -1535,6 +1590,7 @@ body{
     min-height:100vh;
 }
 
+
  </style>
 </head>
 <body>
@@ -1668,10 +1724,10 @@ delicious vegetarian meals, guided sightseeing and hassle-free darshan at India'
         <p>AC Deluxe ₹8,500 | AC Sleeper ₹10,500 </p>
 
        <div class="button-group">
-   <a href="amarnath.html" class="learn-more">
+   <a href="#" class="learn-more">
             View Details<i class="fas fa-arrow-right"></i>
             </a>
-    <a href="https://wa.me/919256469327" class="book-btn">Book Now</a>
+    <a href="#" class="booking-closed">Booking Closed</a>
 </div>
     </div>
      <!-- South Tour 2026 -->
